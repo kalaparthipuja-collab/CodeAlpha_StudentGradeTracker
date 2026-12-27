@@ -27,7 +27,7 @@ public class StudentGradeTracker {
             choice = sc.nextInt();
             sc.nextLine();
 
-            switch(choice)  {
+            switch (choice) {
 
                 case 1:
                     System.out.print("Enter student name: ");
@@ -109,7 +109,6 @@ public class StudentGradeTracker {
                 case 6:
                     if (names.isEmpty()) {
                         System.out.println("No students available.");
-                        break;
                     } else {
 
                         int total = 0;
@@ -158,7 +157,7 @@ public class StudentGradeTracker {
 
                         double average = (double) total / marks.size();
 
-                        
+                        System.out.println("--------------------------");
                         System.out.println("Total Marks: " + total);
                         System.out.println("Average: " + average);
                         System.out.println("Highest: " + highName + " - " + highest);
